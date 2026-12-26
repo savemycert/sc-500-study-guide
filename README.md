@@ -1,8 +1,8 @@
 # SC-500 Study Guide: Microsoft Certified: Cloud and AI Security Engineer Associate
 
-A free, open study guide for the **Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full free lesson for every topic.
+A free, open study guide for the **Microsoft Certified: Cloud and AI Security Engineer Associate (SC-500)** exam: revision notes for every domain, side-by-side comparisons of commonly confused services, a glossary, 20 worked sample questions, and the official syllabus as a checklist with a full lesson for every topic.
 
-Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide), where you can read every lesson free, [practice with explained questions](https://www.savemycert.com/practice/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide) and [take timed mock exams](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide).
+Maintained by [SaveMyCert](https://www.savemycert.com/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide), where a free account opens every lesson, with [explained practice questions](https://www.savemycert.com/practice/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide) every day and one free 10-question timed mock. Unlimited practice and full-length [mock exams](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide) are a one-time paid upgrade.
 
 ## Contents
 
@@ -61,11 +61,11 @@ Microsoft publishes each weight as a range (for example 30–35%). The figures h
 
 ## Syllabus checklist
 
-Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the complete, free lesson.
+Tick each topic off once you can explain it without notes. The "Must know" facts are the ones questions turn on. Each lesson link goes to the full lesson. Lesson overviews are open to everyone, and a free account opens the complete notes.
 
 ### Domain 1: Manage identity, access, and governance
 
-**Weight: 24%.** Microsoft Entra ID access controls (PIM, Conditional Access, authentication methods, app identities, managed identities), Azure Key Vault, and governance with Azure Policy, Defender for Cloud, RBAC and locks. Official weighting 20–25%.
+**Weight: 24%.** Microsoft Entra ID access controls (PIM, Conditional Access, authentication methods, app identities, managed identities), Azure Key Vault, and governance with Azure Policy, Defender for Cloud, RBAC and locks.
 
 📝 Revision notes: [Domain 1: Manage identity, access, and governance](notes/domain-1-manage-identity-access-and-governance.md)
 
@@ -87,7 +87,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 2: Secure storage, databases, and networking
 
-**Weight: 28%.** Storage account and Azure SQL security with Defender protections, and network security: NSGs/ASGs, Virtual Network Manager, Virtual WAN, VPN, Entra Private Access, Private Link and Azure Firewall. Official weighting 25–30%.
+**Weight: 28%.** Storage account and Azure SQL security with Defender protections, and network security: NSGs/ASGs, Virtual Network Manager, Virtual WAN, VPN, Entra Private Access, Private Link and Azure Firewall.
 
 📝 Revision notes: [Domain 2: Secure storage, databases, and networking](notes/domain-2-secure-storage-databases-and-networking.md)
 
@@ -109,7 +109,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 3: Secure compute
 
-**Weight: 24%.** Securing AI workloads and agents (Purview DSPM, Entra Agent ID, Foundry guardrails, Defender for AI), servers and VMs (encryption, Bastion, JIT, Arc, Defender for Servers) and application platforms (containers, AKS, Functions, App Service, WAF, API Management). Official weighting 20–25%.
+**Weight: 24%.** Securing AI workloads and agents (Purview DSPM, Entra Agent ID, Foundry guardrails, Defender for AI), servers and VMs (encryption, Bastion, JIT, Arc, Defender for Servers) and application platforms (containers, AKS, Functions, App Service, WAF, API Management).
 
 📝 Revision notes: [Domain 3: Secure compute](notes/domain-3-secure-compute.md)
 
@@ -131,7 +131,7 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ### Domain 4: Manage and monitor security posture
 
-**Weight: 24%.** Defender for Cloud posture management (CSPM, compliance, workload protection, multicloud connectors, EASM), Microsoft Sentinel data collection and automation, and Microsoft Security Copilot. Official weighting 20–25%.
+**Weight: 24%.** Defender for Cloud posture management (CSPM, compliance, workload protection, multicloud connectors, EASM), Microsoft Sentinel data collection and automation, and Microsoft Security Copilot.
 
 📝 Revision notes: [Domain 4: Manage and monitor security posture](notes/domain-4-manage-and-monitor-security-posture.md)
 
@@ -153,10 +153,10 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 ## How to study for SC-500
 
-1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. Every lesson is free on the [SC-500 revision notes](https://www.savemycert.com/revision/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide).
+1. **Read the lesson for each topic** in the checklist above, starting with the heaviest domain. They are all in the [SC-500 revision notes](https://www.savemycert.com/revision/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide), free with an account.
 2. **Practice straight after reading.** Answer [SC-500 practice questions](https://www.savemycert.com/practice/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide) on the topic you just read. Each option comes with an explanation of why it is right or wrong.
 3. **Review what you got wrong**, re-read that lesson section, and tick the topic off only when you get its questions right.
-4. **Take a full-length [SC-500 mock exam](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide)** under the real time limit. Aim to pass mocks comfortably before you book.
+4. **Take a full-length [SC-500 mock exam](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide)** under the real time limit (full-length mocks need Pro). Aim to pass mocks comfortably before you book.
 5. **On the last day**, skim the [SC-500 cheat sheet](https://www.savemycert.com/cheat-sheet/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide) instead of starting anything new.
 
 ## Sample questions
@@ -167,9 +167,9 @@ Tick each topic off once you can explain it without notes. The "Must know" facts
 
 - [Microsoft SC-500 study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/sc-500): the official source (Microsoft Learn)
 - [SC-500 certification overview](https://www.savemycert.com/certifications/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide)
-- [SC-500 revision notes](https://www.savemycert.com/revision/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): every lesson, free to read
+- [SC-500 revision notes](https://www.savemycert.com/revision/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): every lesson, free with an account
 - [SC-500 practice questions](https://www.savemycert.com/practice/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): with an explanation on every option
-- [SC-500 mock exams](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): full-length and timed
+- [SC-500 mock exams](https://www.savemycert.com/mocks/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): timed; one 10-question mock is free, full-length mocks need Pro
 - [SC-500 cheat sheet](https://www.savemycert.com/cheat-sheet/cloud-ai-security-engineer-associate/?utm_source=github&utm_medium=readme&utm_campaign=sc-500-study-guide): the key facts on one page
 - [All certification study guides](https://github.com/savemycert/certification-study-guides)
 
